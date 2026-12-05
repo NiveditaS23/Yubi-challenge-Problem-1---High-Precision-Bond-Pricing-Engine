@@ -10,7 +10,7 @@ Target Commit Hash: b79d641e12ec66a099da2e0cc3445adf9cae837a
 
 ## 1\. Problem Definition
 
-Turn a term sheet plus a quote (yield, clean/dirty price, or z-spread) into price, accrued interest, yield, risk and price elasticity for large universes, honouring real conventions: day-counts, business-day rules, end-of-month, stubs, amortization, calls/puts. "Deterministic" means identical bits for identical input, regardless of call order, caching or batch composition.
+Turn a term sheet plus a quote (yield, clean/dirty price, or z-spread) into price, accrued interest, yield, risk and price elasticity for large universes, honouring real conventions: day-counts, business-day rules, end-of-month, stubs, amortization, calls/puts.
 
 ## 2\. Solution Approach with use case
 
@@ -22,7 +22,7 @@ Use case: a desk prices an NCD book against a curve.
 4. Reprice the universe per market tick, vectorised.
 5. Fit demand from orders → elasticity, clearing price, proceeds-maximising price.
 
-Trade-off: float kernel for speed, proven against an exact Decimal oracle.
+Trade-off: Fast float kernel validated against a Decimal oracle.
 
 ## 3\. User Interface Design
 
@@ -30,7 +30,7 @@ CLI with JSON/CSV in and out (`demo`, `price`, `elasticity`, `benchmark`). No GU
 
 ## 4\. System Architecture \& Technical Approach
 
-**Formulation.** With f periods per year and settlement S in period j: τ₁ = f·yf(S, end\_j), τ\_k = τ₁ + k − j, P(y) = Σ A\_k(1+y/f)^(−τ\_k) (simple interest when one flow remains and τ ≤ 1); accrued = outstanding·rate·yf(start\_j, S). P is decreasing and convex, so bracket-safeguarded Newton with analytic derivatives converges globally.
+**Formulation.** With f periods per year and settlement S in period j: τ₁ = f·yf(S, end\_j), τ\_k = τ₁ + k − j, P(y) = Σ A\_k(1+y/f)^(−τ\_k) (simple interest when one flow remains and τ ≤ 1); accrued = outstanding·rate·yf(start\_j, S). Bracket-safeguarded Newton with analytic derivatives solves for yield.
 
 **Elasticity.** ε\_{P,y} = −ModDur·y. Demand ε\_{Q,P} from log-log or semi-log OLS (best R²) with an exact Student-t interval; chain rule ε\_{Q,y} = ε\_{Q,P}·ε\_{P,y}.
 
@@ -42,11 +42,10 @@ CLI with JSON/CSV in and out (`demo`, `price`, `elasticity`, `benchmark`). No GU
 
 **Adversarial cases:** leap-day and month-end schedules; long/short stubs; a 360-flow bond; yields from −50% to 5000%; unattainable prices (raise, never garbage); a callable 13 days from its call (null YTW with reason); malformed input. Elasticity 95% intervals cover truth 94.7–95.5% over 2,000 simulated datasets.
 
-Pure, single-threaded; the only shared state is an LRU cache of immutable values.
 
 ## 6\. Empirical Benchmarks \& Performance Metrics
 
-Environment: Microsoft Windows 11 Home Single Language (64-bit), Python 3.12.10, NumPy 2.5.4.. Data: 20,000 seeded synthetic bonds (7 day-counts, freq 1/2/4/12, 5% zeros, 15% stubs, 10% amortizing, 10% callable, 1 month–30 years). Median of 5 runs \[min–max]:
+Environment: Microsoft Windows 11 Home Single Language (64-bit), Python 3.12.10, NumPy 2.5.4.. Data: 20,000 seeded bonds covering 7 day-counts, 4 frequencies, zeros, stubs, amortization, calls, and 1-month to 30-year maturities. Median of 5 runs \[min–max]:
 
 |Metric|Result|
 |-|-|
@@ -65,13 +64,13 @@ Environment: Microsoft Windows 11 Home Single Language (64-bit), Python 3.12.10,
 
 **At 10× (200k bonds, measured):**
 
-* Compile is linear: 46.6 s at 4.3k/s (pure-Python date arithmetic). Fix: share schedules across identical conventions, shard processes, or port to Rust/Cython.
-* Memory peaks near 2.5 GB (\~12 KB per bond of Python objects). Fix: flat CSR cash-flow arrays, streamed chunks.
+* Compile is linear: 46.6 s at 4.3k/s . Fix: share schedules across identical conventions, shard processes, or port to Rust/Cython.
+* Memory peaks near 2.5 GB (\~12 KB per bond). Fix: flat CSR cash-flow arrays, streamed chunks.
 * Pricing (78 ms) and solving (1.1 s) stay cheap.
 
 ## 8\. AI Assistance Audit Log
 
-Tool Used: Claude (Anthropic) for assistance with code development, test generation, and documentation. I used the generated suggestions as a starting point, reviewed the implementation, tested its behaviour, and made corrections whenever I identified incorrect results or inconsistencies.
+Tool Used: Claude (Anthropic) for assistance with code development, test generation, and documentation. Suggestions were reviewed, tested, and corrected where necessary.
 
 ChatGPT was used as an assistance tool during the development and validation of the High-Precision Bond Pricing Engine.
 
