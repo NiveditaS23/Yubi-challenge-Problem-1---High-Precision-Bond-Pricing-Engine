@@ -46,7 +46,7 @@ Pure, single-threaded; the only shared state is an LRU cache of immutable values
 
 ## 6\. Empirical Benchmarks \& Performance Metrics
 
-Environment: 1 vCPU Xeon 2.10 GHz, Linux x86\_64, Python 3.12.3, numpy 2.5.4, one thread. Data: 20,000 seeded synthetic bonds (7 day-counts, freq 1/2/4/12, 5% zeros, 15% stubs, 10% amortizing, 10% callable, 1 month–30 years). Median of 5 runs \[min–max]:
+Environment: Microsoft Windows 11 Home Single Language (64-bit), Python 3.12.10, NumPy 2.5.4.. Data: 20,000 seeded synthetic bonds (7 day-counts, freq 1/2/4/12, 5% zeros, 15% stubs, 10% amortizing, 10% callable, 1 month–30 years). Median of 5 runs \[min–max]:
 
 |Metric|Result|
 |-|-|
@@ -73,7 +73,7 @@ Environment: 1 vCPU Xeon 2.10 GHz, Linux x86\_64, Python 3.12.3, numpy 2.5.4, on
 
 Tool Used: Claude (Anthropic) for assistance with code development, test generation, and documentation. I used the generated suggestions as a starting point, reviewed the implementation, tested its behaviour, and made corrections whenever I identified incorrect results or inconsistencies.
 
-ChatGPT was used as an assistance tool during the development and validation of the High-Precision Bond Pricing Engine. Its assistance included understanding the project structure, reviewing implementation details, identifying potential edge cases, interpreting test results, and guiding the execution and validation process.
+ChatGPT was used as an assistance tool during the development and validation of the High-Precision Bond Pricing Engine.
 
 1. **Spurious coupon.** Back-generated quasi dates after issue were treated as payment dates, giving a long first stub an extra coupon. A hand-derived ICMA fraction (5/368 + 1/2) disagreed with the engine (5/368). Fix: coupon dates ≥ first\_coupon\_date, plus a structural oracle independent of the engine's date logic.
 2. **Overflow.** The solver's lower bracket overflowed `b\\\*\\\*(−360)` on a 30-year monthly bond; the benchmark caught it. Fix: a floor derived from the longest τ.
