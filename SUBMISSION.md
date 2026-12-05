@@ -75,7 +75,7 @@ Tool Used: Claude (Anthropic) for assistance with code development, test generat
 ChatGPT was used as an assistance tool during the development and validation of the High-Precision Bond Pricing Engine.
 
 1. **Spurious coupon.** Back-generated quasi dates after issue were treated as payment dates, giving a long first stub an extra coupon. A hand-derived ICMA fraction (5/368 + 1/2) disagreed with the engine (5/368). Fix: coupon dates ≥ first\_coupon\_date, plus a structural oracle independent of the engine's date logic.
-2. **Overflow.** The solver's lower bracket overflowed `b\\\*\\\*(−360)` on a 30-year monthly bond; the benchmark caught it. Fix: a floor derived from the longest τ.
+2. **Overflow.** The solver's lower bracket overflowed `b**(−360)` on a 30-year monthly bond; the benchmark caught it. Fix: a floor derived from the longest τ.
 3. **Wrong regime.** Batch Macaulay duration used compound discounting for simple-interest rows; a batch-vs-scalar parity test caught it.
 4. **Non-determinism.** `np.sum` pairwise grouping let padding change a price's last bit. Fix: sequential row accumulation.
 
