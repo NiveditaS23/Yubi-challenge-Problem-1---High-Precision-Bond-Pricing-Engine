@@ -1,10 +1,12 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** NIVEDITA SONI
+Candidate Name: NIVEDITA SONI
 
-**Institution \& Roll Identifier:** VIT Bhopal | 23BCE10556
-**GitHub Repository Link:** https://github.com/NiveditaS23/Yubi-challenge-Problem-1---High-Precision-Bond-Pricing-Engine
-**Target Commit Hash:** b79d641e12ec66a099da2e0cc3445adf9cae837a
+Institution & Roll Identifier: VIT Bhopal | 23BCE10556
+
+GitHub Repository Link: https://github.com/NiveditaS23/Yubi-challenge-Problem-1---High-Precision-Bond-Pricing-Engine
+
+Target Commit Hash: b79d641e12ec66a099da2e0cc3445adf9cae837a
 
 ## 1\. Problem Definition
 
