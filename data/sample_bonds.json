@@ -1,0 +1,455 @@
+{
+ "calendars": {
+  "IN-SAMPLE": [
+   "2026-01-26",
+   "2026-08-15",
+   "2026-10-02",
+   "2026-12-25",
+   "2027-01-26",
+   "2027-08-15",
+   "2027-10-02",
+   "2027-12-25",
+   "2028-01-26",
+   "2028-08-15",
+   "2028-10-02",
+   "2028-12-25",
+   "2029-01-26",
+   "2029-08-15",
+   "2029-10-02",
+   "2029-12-25",
+   "2030-01-26",
+   "2030-08-15",
+   "2030-10-02",
+   "2030-12-25",
+   "2031-01-26",
+   "2031-08-15",
+   "2031-10-02",
+   "2031-12-25",
+   "2032-01-26",
+   "2032-08-15",
+   "2032-10-02",
+   "2032-12-25",
+   "2033-01-26",
+   "2033-08-15",
+   "2033-10-02",
+   "2033-12-25",
+   "2034-01-26",
+   "2034-08-15",
+   "2034-10-02",
+   "2034-12-25",
+   "2035-01-26",
+   "2035-08-15",
+   "2035-10-02",
+   "2035-12-25",
+   "2036-01-26",
+   "2036-08-15",
+   "2036-10-02",
+   "2036-12-25",
+   "2037-01-26",
+   "2037-08-15",
+   "2037-10-02",
+   "2037-12-25",
+   "2038-01-26",
+   "2038-08-15",
+   "2038-10-02",
+   "2038-12-25",
+   "2039-01-26",
+   "2039-08-15",
+   "2039-10-02",
+   "2039-12-25",
+   "2040-01-26",
+   "2040-08-15",
+   "2040-10-02",
+   "2040-12-25",
+   "2041-01-26",
+   "2041-08-15",
+   "2041-10-02",
+   "2041-12-25",
+   "2042-01-26",
+   "2042-08-15",
+   "2042-10-02",
+   "2042-12-25",
+   "2043-01-26",
+   "2043-08-15",
+   "2043-10-02",
+   "2043-12-25",
+   "2044-01-26",
+   "2044-08-15",
+   "2044-10-02",
+   "2044-12-25",
+   "2045-01-26",
+   "2045-08-15",
+   "2045-10-02",
+   "2045-12-25",
+   "2046-01-26",
+   "2046-08-15",
+   "2046-10-02",
+   "2046-12-25",
+   "2047-01-26",
+   "2047-08-15",
+   "2047-10-02",
+   "2047-12-25",
+   "2048-01-26",
+   "2048-08-15",
+   "2048-10-02",
+   "2048-12-25",
+   "2049-01-26",
+   "2049-08-15",
+   "2049-10-02",
+   "2049-12-25",
+   "2050-01-26",
+   "2050-08-15",
+   "2050-10-02",
+   "2050-12-25",
+   "2051-01-26",
+   "2051-08-15",
+   "2051-10-02",
+   "2051-12-25",
+   "2052-01-26",
+   "2052-08-15",
+   "2052-10-02",
+   "2052-12-25",
+   "2053-01-26",
+   "2053-08-15",
+   "2053-10-02",
+   "2053-12-25",
+   "2054-01-26",
+   "2054-08-15",
+   "2054-10-02",
+   "2054-12-25",
+   "2055-01-26",
+   "2055-08-15",
+   "2055-10-02",
+   "2055-12-25",
+   "2056-01-26",
+   "2056-08-15",
+   "2056-10-02",
+   "2056-12-25"
+  ]
+ },
+ "bonds": [
+  {
+   "bond_id": "SAMPLE-GSEC-2036",
+   "issue_date": "2026-06-15",
+   "maturity_date": "2036-06-15",
+   "coupon_rate": 0.071,
+   "frequency": 2,
+   "day_count": "30U/360",
+   "business_day_convention": "FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.0695
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-CORP-2029-QUARTERLY",
+   "issue_date": "2024-09-30",
+   "maturity_date": "2029-09-30",
+   "coupon_rate": 0.0925,
+   "frequency": 4,
+   "day_count": "ACT/365F",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "clean_price",
+    "value": 100.35
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-CORP-2031-ANNUAL",
+   "issue_date": "2026-03-20",
+   "maturity_date": "2031-03-20",
+   "coupon_rate": 0.088,
+   "frequency": 1,
+   "day_count": "ACT/ACT ICMA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.0905
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-ZERO-2028",
+   "issue_date": "2026-06-01",
+   "maturity_date": "2028-12-01",
+   "coupon_rate": 0,
+   "frequency": 2,
+   "day_count": "ACT/365F",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.081
+   },
+   "notional": 10000000,
+   "zero_coupon": true
+  },
+  {
+   "bond_id": "SAMPLE-ZERO-SHORT-2027",
+   "issue_date": "2026-09-15",
+   "maturity_date": "2027-03-15",
+   "coupon_rate": 0,
+   "frequency": 2,
+   "day_count": "ACT/365F",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.072
+   },
+   "notional": 10000000,
+   "zero_coupon": true
+  },
+  {
+   "bond_id": "SAMPLE-AMORT-2030",
+   "issue_date": "2025-09-30",
+   "maturity_date": "2030-09-30",
+   "coupon_rate": 0.095,
+   "frequency": 2,
+   "day_count": "30E/360",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "clean_price",
+    "value": 99.2
+   },
+   "notional": 10000000,
+   "amortization": [
+    [
+     "2028-03-31",
+     0.25
+    ],
+    [
+     "2029-03-31",
+     0.25
+    ],
+    [
+     "2030-03-31",
+     0.25
+    ]
+   ]
+  },
+  {
+   "bond_id": "SAMPLE-CALLABLE-2036",
+   "issue_date": "2021-12-15",
+   "maturity_date": "2036-12-15",
+   "coupon_rate": 0.085,
+   "frequency": 2,
+   "day_count": "30U/360",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "clean_price",
+    "value": 103.5
+   },
+   "notional": 10000000,
+   "calls": [
+    [
+     "2029-12-15",
+     101
+    ],
+    [
+     "2031-12-15",
+     100
+    ]
+   ]
+  },
+  {
+   "bond_id": "SAMPLE-PUTABLE-2033",
+   "issue_date": "2023-06-15",
+   "maturity_date": "2033-06-15",
+   "coupon_rate": 0.0775,
+   "frequency": 2,
+   "day_count": "ACT/ACT ICMA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.082
+   },
+   "notional": 10000000,
+   "puts": [
+    [
+     "2030-06-15",
+     100
+    ]
+   ]
+  },
+  {
+   "bond_id": "SAMPLE-LONG-STUB-2031",
+   "issue_date": "2026-09-10",
+   "maturity_date": "2031-03-15",
+   "coupon_rate": 0.08,
+   "frequency": 2,
+   "day_count": "ACT/ACT ICMA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.083
+   },
+   "notional": 10000000,
+   "eom": false,
+   "first_coupon_date": "2027-03-15"
+  },
+  {
+   "bond_id": "SAMPLE-SHORT-STUB-2030",
+   "issue_date": "2026-11-20",
+   "maturity_date": "2030-03-31",
+   "coupon_rate": 0.08,
+   "frequency": 2,
+   "day_count": "ACT/ACT ICMA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.0765
+   },
+   "notional": 10000000,
+   "first_coupon_date": "2027-03-31"
+  },
+  {
+   "bond_id": "SAMPLE-MONTHLY-2029",
+   "issue_date": "2026-03-05",
+   "maturity_date": "2029-03-05",
+   "coupon_rate": 0.12,
+   "frequency": 12,
+   "day_count": "30E/360",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "clean_price",
+    "value": 101.2
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-FEB-EOM-2031",
+   "issue_date": "2026-02-28",
+   "maturity_date": "2031-02-28",
+   "coupon_rate": 0.069,
+   "frequency": 2,
+   "day_count": "30E/360 ISDA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.07
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-LONG-2056-ANNUAL",
+   "issue_date": "2026-07-01",
+   "maturity_date": "2056-07-01",
+   "coupon_rate": 0.0725,
+   "frequency": 1,
+   "day_count": "ACT/ACT ISDA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.0735
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-DEEP-DISCOUNT-2033",
+   "issue_date": "2026-04-30",
+   "maturity_date": "2033-04-30",
+   "coupon_rate": 0.01,
+   "frequency": 2,
+   "day_count": "ACT/360",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "yield",
+    "value": 0.09
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-ON-COUPON-DATE",
+   "issue_date": "2024-12-15",
+   "maturity_date": "2029-12-15",
+   "coupon_rate": 0.08,
+   "frequency": 2,
+   "day_count": "ACT/ACT ICMA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-15",
+   "quote": {
+    "type": "yield",
+    "value": 0.08
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-LAST-PERIOD-2027",
+   "issue_date": "2025-02-15",
+   "maturity_date": "2027-02-15",
+   "coupon_rate": 0.085,
+   "frequency": 2,
+   "day_count": "ACT/ACT ICMA",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "clean_price",
+    "value": 100.4
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-ZSPREAD-2032",
+   "issue_date": "2025-05-15",
+   "maturity_date": "2032-05-15",
+   "coupon_rate": 0.09,
+   "frequency": 2,
+   "day_count": "30U/360",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "z_spread",
+    "value": 0.0125
+   },
+   "notional": 10000000
+  },
+  {
+   "bond_id": "SAMPLE-DIRTY-2028",
+   "issue_date": "2025-08-10",
+   "maturity_date": "2028-08-10",
+   "coupon_rate": 0.088,
+   "frequency": 4,
+   "day_count": "ACT/365F",
+   "business_day_convention": "MODIFIED_FOLLOWING",
+   "calendar": "IN-SAMPLE",
+   "settlement_date": "2026-12-07",
+   "quote": {
+    "type": "dirty_price",
+    "value": 101.7
+   },
+   "notional": 10000000
+  }
+ ]
+}

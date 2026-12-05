@@ -1,0 +1,7 @@
+[project]
+name = "yubi-bond-pricing-engine"
+version = "1.0.0"
+description = "Deterministic, high-throughput bond pricing engine (Yubi Engineering Campus Challenge, Problem 1)"
+requires-python = ">=3.12,<3.13"
+# Exact pin. requirements.lock is the file the Dockerfile installs; keep the two identical.
+dependencies = ["numpy==2.5.4"]
