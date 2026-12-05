@@ -3,8 +3,8 @@
 **Candidate Name:** NIVEDITA SONI
 
 **Institution \& Roll Identifier:** VIT Bhopal | 23BCE10556
-**GitHub Repository Link:** \[REPO URL]
-**Target Commit Hash:** \[SHA]
+**GitHub Repository Link:** https://github.com/NiveditaS23/Yubi-challenge-Problem-1---High-Precision-Bond-Pricing-Engine
+**Target Commit Hash:** 27deb2e7b00e12ca5c32c4002c7bdd4f12908a99
 
 ## 1\. Problem Definition
 
@@ -71,8 +71,10 @@ Environment: 1 vCPU Xeon 2.10 GHz, Linux x86\_64, Python 3.12.3, numpy 2.5.4, on
 
 Tool Used: Claude (Anthropic) for assistance with code development, test generation, and documentation. I used the generated suggestions as a starting point, reviewed the implementation, tested its behaviour, and made corrections whenever I identified incorrect results or inconsistencies.
 
+ChatGPT was used as an assistance tool during the development and validation of the High-Precision Bond Pricing Engine. Its assistance included understanding the project structure, reviewing implementation details, identifying potential edge cases, interpreting test results, and guiding the execution and validation process.
+
 1. **Spurious coupon.** Back-generated quasi dates after issue were treated as payment dates, giving a long first stub an extra coupon. A hand-derived ICMA fraction (5/368 + 1/2) disagreed with the engine (5/368). Fix: coupon dates ≥ first\_coupon\_date, plus a structural oracle independent of the engine's date logic.
-2. **Overflow.** The solver's lower bracket overflowed `b\*\*(−360)` on a 30-year monthly bond; the benchmark caught it. Fix: a floor derived from the longest τ.
+2. **Overflow.** The solver's lower bracket overflowed `b\\\*\\\*(−360)` on a 30-year monthly bond; the benchmark caught it. Fix: a floor derived from the longest τ.
 3. **Wrong regime.** Batch Macaulay duration used compound discounting for simple-interest rows; a batch-vs-scalar parity test caught it.
 4. **Non-determinism.** `np.sum` pairwise grouping let padding change a price's last bit. Fix: sequential row accumulation.
 
