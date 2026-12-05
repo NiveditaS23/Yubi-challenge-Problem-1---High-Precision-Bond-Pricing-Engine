@@ -45,7 +45,7 @@ CLI with JSON/CSV in and out (`demo`, `price`, `elasticity`, `benchmark`). No GU
 
 ## 6\. Empirical Benchmarks \& Performance Metrics
 
-Environment: Microsoft Windows 11 Home Single Language (64-bit), Python 3.12.10, NumPy 2.5.4.. Data: 20,000 seeded bonds covering 7 day-counts, 4 frequencies, zeros, stubs, amortization, calls, and 1-month to 30-year maturities. Median of 5 runs \[min–max]:
+Environment: Microsoft Windows 11 Home Single Language (64-bit), Python 3.12.10, NumPy 2.5.4. Data: 20,000 seeded bonds covering 7 day-counts, 4 frequencies, zeros, stubs, amortization, calls, and 1-month to 30-year maturities. Median of 5 runs [min–max]:
 
 |Metric|Result|
 |-|-|
@@ -64,7 +64,7 @@ Environment: Microsoft Windows 11 Home Single Language (64-bit), Python 3.12.10,
 
 **At 10× (200k bonds, measured):**
 
-* Compile is linear: 46.6 s at 4.3k/s . Fix: share schedules across identical conventions, shard processes, or port to Rust/Cython.
+* Compile is linear: 46.6 s at 4.3k/s. Fix: share schedules across identical conventions, shard processes, or port to Rust/Cython.
 * Memory peaks near 2.5 GB (\~12 KB per bond). Fix: flat CSR cash-flow arrays, streamed chunks.
 * Pricing (78 ms) and solving (1.1 s) stay cheap.
 
